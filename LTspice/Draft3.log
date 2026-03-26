@@ -1,0 +1,24 @@
+LTspice 24.1.10 for Windows
+Circuit: C:\Users\Estudiantes\Documents\LTspice\Draft3.net
+Start Time: Mon Mar 16 13:44:06 2026
+C:\Users\Estudiantes\Documents\LTspice\Draft3.net(3): Sub-circuit pin names do not match number of nodes. Expected 8 pin names, found 6.
+X§U1 N001 N005 N001 N001 N002 N006 VCC 0 74HC107 VCC=5 SPEED=1.0 TRIPDT=1e-9 ;§pnba J)CLK)K)CLR)Q)_Q
+                                                                            ^^^^^^^^^^^^^^^^^^^^^^^^
+C:\Users\Estudiantes\Documents\LTspice\Draft3.net(4): Sub-circuit pin names do not match number of nodes. Expected 8 pin names, found 6.
+X§U2 N001 N002 N001 N001 N003 N007 VCC 0 74HC107 VCC=5 SPEED=1.0 TRIPDT=1e-9 ;§pnba J)CLK)K)CLR)Q)_Q
+                                                                            ^^^^^^^^^^^^^^^^^^^^^^^^
+C:\Users\Estudiantes\Documents\LTspice\Draft3.net(5): Sub-circuit pin names do not match number of nodes. Expected 8 pin names, found 6.
+X§U3 N001 N003 N001 N001 N004 N008 VCC 0 74HC107 VCC=5 SPEED=1.0 TRIPDT=1e-9 ;§pnba J)CLK)K)CLR)Q)_Q
+                                                                            ^^^^^^^^^^^^^^^^^^^^^^^^
+solver = Normal
+Maximum thread count: 16
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration for .op point succeeded.
+Total elapsed time: 0.178 seconds.
+
+Files loaded:
+C:\Users\Estudiantes\Documents\LTspice\Draft3.net
+C:\Users\Estudiantes\Documents\LTspice\74HC.lib
+
